@@ -1,0 +1,1 @@
+print("f6 file is created in master branch")
